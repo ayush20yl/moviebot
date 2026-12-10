@@ -1,0 +1,7 @@
+.env
+data/.cache/
+node_modules/
+
+.vercel
+data/d/
+*.log

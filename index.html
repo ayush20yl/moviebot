@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fbe5d3">
+<title>Matinee</title>
+<meta name="description" content="Answer five strange little questions and Matinee picks a film or an anime you haven't seen, with where to watch it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://image.tmdb.org">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#">matinee</a>
+  <div class="modes" role="group" aria-label="Choose a library"><a href="#" data-mode="movies" aria-current="page"><span aria-hidden="true">🎬</span>Movies</a><a href="#a/" data-mode="anime" aria-current="false"><span aria-hidden="true">🌸</span>Anime</a></div>
+  <nav>
+    <a href="#play" data-nav="play">Play</a>
+    <a href="#library" data-nav="library">Library</a>
+    <a href="#lists" data-nav="lists" title="Your watchlist and seen list">Lists <span id="seen-n" class="pill">0</span></a>
+    <button class="snd" id="snd" type="button" aria-pressed="true"></button>
+  </nav>
+</header>
+<main id="app" aria-live="polite"><div class="loading">Loading the library…</div></main>
+<footer class="foot">
+  <span>Film and anime data and images from <a href="https://www.themoviedb.org/" target="_blank" rel="noopener">TMDB</a>. This product uses the TMDB API but is not endorsed or certified by TMDB.</span>
+  <span>Streaming availability by <a href="https://www.justwatch.com/" target="_blank" rel="noopener">JustWatch</a>.</span>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

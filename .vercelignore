@@ -1,0 +1,10 @@
+# Never upload secrets, the raw TMDB build cache, or local-only tooling.
+.env
+.env.*
+data/.cache
+node_modules
+.claude
+scripts
+server.mjs
+*.log
+data/d

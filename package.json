@@ -1,0 +1,12 @@
+{
+  "name": "matinee",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "data": "node scripts/build-data.mjs && node scripts/shard-details.mjs && node scripts/build-traits.mjs",
+    "shard": "node scripts/shard-details.mjs",
+    "anime": "node scripts/build-anime.mjs && node scripts/build-traits.mjs",
+    "traits": "node scripts/build-traits.mjs"
+  }
+}
